@@ -457,3 +457,70 @@ header {
     line-height: 1.5;
     color: #2F2B43B2;
 }
+
+
+
+
+
+.s9 article {
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+
+.bans9 {
+    background-color: #2F2B430A;
+    border-radius: 20px;
+    padding: 35px 40px 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.ls9 h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #140A32;
+    max-width: 280px;
+    padding-bottom: 35px;
+}
+
+.ms9 {
+    padding-bottom: 35px;
+}
+
+.forms9 {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.forms9 input {
+    width: 230px;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    font-size: 16px;
+}
+
+.forms9 button {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    background-color: #33836E;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pd {
+    font-size: 12px;
+    color: #2F2B4366;
+}
+
+.rs9 img {
+    display: block;
+    max-width: 220px;
+}
