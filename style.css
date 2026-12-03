@@ -94,3 +94,100 @@ header{
     position: sticky;
     top: 0px;
 }
+
+
+
+.s1 article, .s2 article, .s3 article, .s4 article, .s5 article, .s6 article,
+.s7 article, .s8 article, .s9 article, .s10 article, .s11 article, .s12 article, .s13 article {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+
+.s3 article {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+.divs3 {
+    max-width: 650px;
+}
+
+.glavni {
+    font-size: 14px;
+    color: #2F2B4380;
+    margin-bottom: 25px;
+}
+
+.h1s3 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #140A32;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.p1s3 {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #140A32;
+    margin-bottom: 30px;
+}
+
+.ds3 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.btns3 {
+    padding: 16px 36px;
+    border: none;
+    border-radius: 10px;
+    background-color: #33836E;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.p2s3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #33836E;
+    text-decoration: underline;
+    margin-bottom: 4px;
+}
+
+.p3s3 {
+    font-size: 12px;
+    color: #2F2B4380;
+}
+
+.chor {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.chizxo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    color: #140A32;
+}
+
+.imgs3 img {
+    max-width: 100%;
+    height: auto;
+}
