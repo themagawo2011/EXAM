@@ -787,3 +787,34 @@ header {
     font-size: 14px;
     color: #FFFFFFCC;
 }
+
+
+
+
+
+
+
+.s13 article {
+    padding-top: 20px;
+    padding-bottom: 80px;
+}
+
+.divs13 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px 25px;
+}
+
+.divcha h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #140A32;
+    margin-bottom: 14px;
+}
+
+.divcha p {
+    font-size: 16px;
+    color: #2F2B43B2;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
