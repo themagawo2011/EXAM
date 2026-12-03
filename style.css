@@ -39,15 +39,15 @@
 
 .divs1{
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 50px;
 }
 
 .s1 article{
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 50px;
+    gap: 40px;
     padding: 40px;
 }
 
@@ -86,7 +86,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 220px;
+    gap: 110px;
     margin-top: -25px;
 }
 
@@ -523,4 +523,32 @@ header {
 .rs9 img {
     display: block;
     max-width: 220px;
+}
+
+
+
+
+
+.s10 article {
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+
+.p1s10 {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #140A32;
+    margin-bottom: 15px;
+}
+.btns10 {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    background-color: #E0ECE9;
+    color: #33836E;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 15px;
+    cursor: pointer;
 }
