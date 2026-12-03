@@ -263,3 +263,44 @@ header {
     color: #33836E;
     text-decoration: none;
 }
+
+
+
+
+
+
+.s6 article {
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+
+.divs6 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.kunj2 {
+    background-color: #2F2B430A;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.divk {
+    min-width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: #EBF7F3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kunj2 p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #140A32;
+}
