@@ -415,3 +415,45 @@ header {
     font-size: 12px;
     color: #FFFFFF80;
 }
+
+
+
+
+
+.s8 article {
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+
+.divs8 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.dvs8 {
+    border: 1px solid #2F2B4326;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.kals8 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.kals8 h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #140A32;
+    border-bottom: 1px solid #33836E;
+    padding-bottom: 4px;
+}
+
+.dvs8 p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #2F2B43B2;
+}
