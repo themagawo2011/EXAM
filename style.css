@@ -87,6 +87,7 @@
     justify-content: center;
     align-items: center;
     gap: 220px;
+    margin-top: -25px;
 }
 
 header {
@@ -303,4 +304,114 @@ header {
     font-size: 16px;
     line-height: 1.5;
     color: #140A32;
+}
+
+
+
+
+
+
+.s7 article {
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+
+.dvs7 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 40px;
+}
+
+.dvvs7 {
+    max-width: 560px;
+    padding-bottom: 30px;
+}
+
+.p1s7 {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #140A32;
+    margin-bottom: 30px;
+}
+
+.ts7 {
+    display: flex;
+    gap: 40px;
+}
+
+.nums7 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #33836E;
+    margin-bottom: 6px;
+}
+
+.subs7 {
+    font-size: 16px;
+    color: #140A32;
+}
+
+.rs7 img {
+    max-width: 100%;
+    display: block;
+}
+
+.bas7 {
+    background-color: #33836E;
+    border-radius: 20px;
+    padding: 35px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    color: #FFFFFF;
+}
+
+.p2s7 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.p3s7 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.p4s7 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.forms7 {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.forms7 input {
+    width: 240px;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #140A32;
+}
+
+.forms7 button {
+    padding: 14px 28px;
+    border: 1px solid #FFFFFF;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pol {
+    font-size: 12px;
+    color: #FFFFFF80;
 }
