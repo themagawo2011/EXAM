@@ -818,3 +818,175 @@ header {
     margin-bottom: 10px;
     cursor: pointer;
 }
+
+
+
+
+@media (max-width: 610px) {
+    .s1 article {
+        flex-wrap: wrap;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        gap: 12px;
+    }
+
+    .s1 article input,
+    .s1 article button,
+    .divs1,
+    .s2 {
+        display: none;
+    }
+
+    .pomow {
+        font-size: 22px;
+    }
+
+    .s3 article {
+        flex-direction: column-reverse;
+        padding-top: 15px;
+        padding-bottom: 30px;
+        gap: 20px;
+    }
+
+    .h1s3 {
+        font-size: 24px;
+    }
+
+    .ds3 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .btns3 {
+        width: 100%;
+    }
+
+    .chor {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .divs5 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .kunj {
+        padding: 15px;
+    }
+
+    .p2s5 {
+        font-size: 13px;
+    }
+
+    .p3s5 {
+        font-size: 16px;
+    }
+
+    .divs6 {
+        grid-template-columns: 1fr;
+    }
+
+    .kunj2 {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .dvs7 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .ts7 {
+        gap: 20px;
+    }
+
+    .nums7 {
+        font-size: 22px;
+    }
+
+    .bas7 {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 20px;
+    }
+
+    .p3s7 {
+        font-size: 28px;
+    }
+
+    .forms7 {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .forms7 input,
+    .forms7 button {
+        width: 100%;
+    }
+
+    .divs8 {
+        grid-template-columns: 1fr;
+    }
+
+    .bans9 {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 20px 0 20px;
+    }
+
+    .ls9 h2 {
+        font-size: 24px;
+        padding-bottom: 0;
+    }
+
+    .forms9 {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .forms9 input,
+    .forms9 button {
+        width: 100%;
+    }
+
+    .rs9 {
+        align-self: center;
+    }
+
+    .divs11 {
+        grid-template-columns: 1fr;
+    }
+
+    .divs12 {
+        flex-direction: column;
+    }
+
+    .lfs12,
+    .rs12 {
+        width: 100%;
+    }
+
+    .rs12 {
+        padding: 25px 20px;
+    }
+
+    .ff {
+        flex-direction: column-reverse;
+        gap: 12px;
+    }
+
+    .inps12 {
+        flex-direction: column;
+    }
+
+    .divs13 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 15px;
+    }
+}
